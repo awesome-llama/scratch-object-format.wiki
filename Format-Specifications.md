@@ -2,7 +2,7 @@ The format is structured as a list, with each element given an `address` (an ind
 
 The first element is always an address to where the root object is located. 
 
-## Objects
+# Objects
 Object Type | Name | Purpose
 --- | --- | ---
 V | Value | Store a single value, for example a number or string. Note that it will be stored as a string, the user must convert it if they need to.
@@ -12,3 +12,21 @@ AV | Array of Values | An array containing only values. Contains the count, foll
 D | Dictionary | An array of key-value pairs. Can only contain Pointers and/or Values. Contains the count followed by groups of 3 elements being the key name, object type, and value.
 DV | Dictionary of Values | An array of key-value pairs. Contains the count followed by groups of 2 elements being the key name and value.
 
+
+# Examples
+[Examples](https://github.com/awesome-llama/scratch-object-format/tree/main/examples/encoded)
+
+```json
+["alfa","bravo","charlie","delta","echo"]
+```
+becomes
+```
+2
+AV
+5
+alfa
+bravo
+charlie
+delta
+echo
+```
