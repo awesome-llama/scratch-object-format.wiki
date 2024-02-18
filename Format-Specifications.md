@@ -1,4 +1,4 @@
-The format is structured as a list, with each element given an `address` (an index) starting from 1. This makes it possible to represent in Scratch lists as well as in text files with an element per line.
+The format is structured as a list, with each element given an `address` (an index) starting from 1. All content should be printable text. This makes it possible to represent in Scratch lists as well as in text files. If stored in a text file, separate the list elements with newlines or another separating character such as comma.
 
 The first element is always an address to where the root object is located. 
 
@@ -11,3 +11,4 @@ A | Array | An array of Pointers and/or Values. Contains the count, followed by 
 AV | Array of Values | An array containing only values. Contains the count, followed by the values of each element. 
 D | Dictionary | An array of key-value pairs. Can only contain Pointers and/or Values. Contains the count followed by groups of 3 elements being the key name, object type, and value.
 DV | Dictionary of Values | An array of key-value pairs. Contains the count followed by groups of 2 elements being the key name and value.
+
