@@ -30,38 +30,38 @@ DV | Dictionary of Values | An array of key-value pairs. Contains the count foll
     "key5": [101,102,103,104]
 }
 ```
-becomes
+becomes... (addresses have been added at the start of each line for readability)
 ```
-16
-DV
-3
-a
-alfa
-b
-bravo
-c
-charlie
-AV
-4
-101
-102
-103
-104
-D
-5
-key1
-V
-hello
-key2
-V
-123
-key3
-V
-True
-key4
-P
-2
-key5
-P
-10
+01: 16
+02: DV
+03: 3
+04: a
+05: alfa
+06: b
+07: bravo
+08: c
+09: charlie
+10: AV
+11: 4
+12: 101
+13: 102
+14: 103
+15: 104
+16: D
+17: 5
+18: key1
+19: V
+20: hello
+21: key2
+22: V
+23: 123
+24: key3
+25: V
+26: True
+27: key4
+28: P
+29: 2
+30: key5
+31: P
+32: 10
 ```
