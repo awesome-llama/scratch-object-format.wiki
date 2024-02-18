@@ -16,8 +16,25 @@ DV | Dictionary of Values | An array of key-value pairs. Contains the count foll
 # Examples
 [Examples](https://github.com/awesome-llama/scratch-object-format/tree/main/examples/encoded)
 
+## Array
 ```json
 ["alfa","bravo","charlie","delta","echo"]
+```
+becomes
+```
+2
+AV
+5
+alfa
+bravo
+charlie
+delta
+echo
+```
+
+## Dictionary
+```json
+{"a": "alfa","b": "bravo","c": "charlie","d": "delta","e": "echo"}
 ```
 becomes
 ```
