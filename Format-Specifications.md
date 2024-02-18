@@ -39,11 +39,16 @@ echo
 becomes
 ```
 2
-AV
+DV
 5
+a
 alfa
+b
 bravo
+c
 charlie
+d
 delta
+e
 echo
 ```
