@@ -5,7 +5,7 @@ The first element is always an address to the root object.
 # Objects
 Object Type | Name | Purpose
 --- | --- | ---
-V | Value | Store a single value, for example a number or string. Note that it will be stored as a string, the user must convert it if they need to.
+V | Value | Store a single string value. Numbers or other data types may use it, but it is up to the user to handle conversions.
 P | Pointer | An address to an object stored elsewhere in the list.
 A | Array | An array of Pointers and/or Values. Contains the count, followed by groups of 2 elements being the contained object type and the object value. 
 AV | Array of Values | An array containing only values. Contains the count, followed by the values of each element. 
@@ -42,7 +42,7 @@ becomes... (addresses have been added at the start of each line for readability)
 08: 123
 09: key3
 10: V
-11: TRUE
+11: true
 12: key4
 13: P
 14: 18
