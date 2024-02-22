@@ -1,6 +1,6 @@
 The format is structured as a list, with each element given an `address` (an index) starting from 1. All content should be printable text. This makes it possible to represent in Scratch lists as well as in text files. If stored in a text file, separate the list elements with newlines or another separating character.
 
-The first element is always an address to where the root object is located. 
+The first element is always an address to the root object. 
 
 # Objects
 Object Type | Name | Purpose
@@ -32,36 +32,35 @@ DV | Dictionary of Values | An array of key-value pairs. Contains the count foll
 ```
 becomes... (addresses have been added at the start of each line for readability)
 ```
-01: 16
-02: DV
-03: 3
-04: a
-05: alfa
-06: b
-07: bravo
-08: c
-09: charlie
-10: AV
-11: 4
-12: 101
-13: 102
-14: 103
-15: 104
-16: D
-17: 5
-18: key1
-19: V
-20: hello
-21: key2
-22: V
-23: 123
-24: key3
-25: V
-26: True
-27: key4
-28: P
-29: 2
-30: key5
-31: P
-32: 10
+01: D
+02: 5
+03: key1
+04: V
+05: hello
+06: key2
+07: V
+08: 123
+09: key3
+10: V
+11: TRUE
+12: key4
+13: P
+14: 18
+15: key5
+16: P
+17: 26
+18: DV
+19: 3
+20: a
+21: alfa
+22: b
+23: bravo
+24: c
+25: charlie
+26: AV
+27: 4
+28: 101
+29: 102
+30: 103
+31: 104
 ```
